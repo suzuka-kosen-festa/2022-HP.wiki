@@ -35,3 +35,35 @@ Enter で起動します。
 Settingタブに移動したら、 Token Storage を GitHub に変更します。
 
 ![image](https://user-images.githubusercontent.com/60056125/174476981-dfca4bd8-ef9e-40c0-984f-99ffa88cfe31.png)
+
+上のような画面になったら、 Add new credentials をクリックします。
+以下のような画面になると思うので、それぞれの欄に入力していきます。
+
+- Name: 2022-HP
+- Personal Access Token: 後で記載
+- Repository: suzuka-kosen-festa/2022-HP
+- Default branch: figma
+- File Path: data/tokens.json
+
+![image](https://user-images.githubusercontent.com/60056125/174477090-e07859a1-ab42-4196-9f26-880d8270a446.png)
+
+Personal Access Token はこのページから取得します。
+
+https://github.com/settings/tokens
+
+Generate new token をクリックして、以下のように設定してください。
+
+- Note: 2022-HP
+- Expiration: 90 days
+- Select scopes: repo にチェック
+
+![image](https://user-images.githubusercontent.com/60056125/174477267-078d6f48-7e27-4cc9-9e88-f40ae40885b7.png)
+
+Generate token をクリックすると、トークンが生成されるので忘れずコピーしましょう！
+コピーしたものを Figma Tokens の Personal access token の欄にペーストします。
+
+この状態で Save を押します。
+
+![image](https://user-images.githubusercontent.com/60056125/174477380-f3bc083f-f06a-4188-82a5-4c95f848e596.png)
+
+(Repositoryの部分、正しくは suzuka-kosen-festa/2022-HP です)
